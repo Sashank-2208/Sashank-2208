@@ -1,12 +1,4 @@
-- 👋 Hi, I’m @Sashank-2208
-- 👀 I’m interested in ...python
-- 🌱 I’m currently learning ...B.Tech
-- 💞️ I’m looking to collaborate on ...Microsoft
-- 📫 How to reach me ...search in tesla
-- 😄 Pronouns: ...Male
-- ⚡ Fun fact: ...Die with memories, not with dreams
-
-<!---
-Sashank-2208/Sashank-2208 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Aspiring AI Engineer | B.Tech CSE (AI & ML)
+Passionate about Artificial Intelligence, Machine Learning, Python, and building real-world projects.
+Currently learning Python, DSA, Machine Learning, and Deep Learning.
+Currently working on: AI & ML Projects
